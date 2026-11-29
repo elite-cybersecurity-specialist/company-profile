@@ -332,16 +332,16 @@ ECS turns practical cybersecurity work into structured learning through universi
 | Day | Focus |
 | --- | --- |
 | 1 | Autonomous Defensive AI, guided operation and safeguards in a controlled environment. |
-| 2 | System hardening and privacy, including asset discovery, threat models and applicable controls. |
-| 3 | Authorised penetration-testing scope, Black/Grey/White Box concepts, reporting and remediation. |
+| 2 | Authorised penetration testing: customer questions, scope, Black/Grey/White Box concepts, laboratory assessment, evidence and reporting. |
+| 3 | System hardening and remediation: applicable CIS Level 2 and DISA STIG controls, Ubuntu/Ansible, the ECS eight-step method and A/B/C verification. |
 
 <!-- ECS-COMPANY-ADDITION:education-status:BEGIN -->
 
-University seminars are planned for **2027**, with preparations underway.
+University seminars are planned for **2027**, with preparations underway. **Malaysia is the programme headquarters**, with proposed university collaboration across **Southeast Asia**.
 
 <!-- ECS-COMPANY-ADDITION:education-status:END -->
 
-[Department overview][education-overview] · [Three-day seminar outline][seminar-outline]
+[Department overview][education-overview] · [Detailed 2027 university programme](https://github.com/elite-cybersecurity-specialist/university-syllabus) · [Earlier seminar outline][seminar-outline]
 
 <a id="01-ai-rd-department"></a>
 
