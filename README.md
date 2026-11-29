@@ -26,7 +26,7 @@ Behind these engagements is a discreet network of highly skilled cybersecurity s
 
 | What you need | How ECS helps |
 | --- | --- |
-| Strengthen critical systems | [Advanced system hardening](#01-elite-defence-department), secure configurations and verification across agreed infrastructure. |
+| Strengthen critical systems | [Advanced system hardening](#ecs-eight-step-defensive-hardening), secure configurations and verification across agreed infrastructure. |
 | Test defensive readiness | [RED TEAM operations and penetration testing](#02-elite-offensive-department) that examine attack paths, exploitable weaknesses and detection effectiveness. |
 | Protect sensitive work | [Secure Android engineering and privacy architecture](#01-elite-defence-department), with [counter-surveillance assessment](#spyware-detection-counter-surveillance) where required. |
 | Build secure platforms | [Software, websites and application development](#03-software--website-development-department) designed around users, data and operational requirements. |
@@ -90,7 +90,38 @@ Team Leaders assign daily work, guide staff, check quality, monitor progress and
 
 ![Elite Defence system hardening across infrastructure, applications, networks and devices](assets/ecs-2026/slides/01-professional-services/01-elite-defence/12-defensive-system-hardening.jpg)
 
-**Defensive System Hardening.** A secure configuration has to work with the services people depend on. ECS studies the existing environment, maps applicable controls, applies approved changes and verifies security enforcement alongside service operation. Scope can include Linux and Windows servers, operating systems, cloud, virtualisation, websites, APIs, databases, endpoints, networks, Wi-Fi, CCTV and IoT. Ongoing work can cover integrity monitoring, controlled updates, encrypted backups and recovery checks.
+**Defensive System Hardening.** A secure configuration has to work with the services people depend on. ECS studies the existing environment, maps applicable controls, applies approved changes and verifies security enforcement alongside service operation. Scope can include Windows and Linux workstations and servers, supported mobile devices, networks, Wi-Fi, routers, switches, firewalls, CCTV, IoT, websites, APIs, databases, cloud, virtualisation and containers. Firmware, hardware and management-interface protection are considered where applicable. Ongoing work can cover integrity monitoring, controlled updates, encrypted backups and recovery checks.
+
+<a id="ecs-eight-step-defensive-hardening"></a>
+
+**ADVANCED DEFENSIVE HARDENING — ECS 8-STEP ENGINEERING METHOD**
+
+![ECS advanced defensive hardening across devices, servers, networks and cloud using an eight-step engineering method.](assets/ecs-2026/slides/01-professional-services/01-elite-defence/ecs-eight-step-defensive-hardening.png)
+
+ECS engineers security around what each asset does, the services and dependencies that must remain available, who and what may access it, and which unnecessary capabilities can be removed. Protection is enforced, monitored and verified while maintaining a workable recovery and maintenance path.
+
+Applicable **CIS Level 2 and DISA STIG requirements** provide foundations, supplemented by role-specific engineering, architecture, testing and recovery measures. Control selection and claims follow the agreed scope, exact platform/version, applicable requirements and documented results.
+
+| Operation | Engineering focus | Output |
+| --- | --- | --- |
+| **01 DISCOVER** | Identify assets, services, access paths and dependencies. | Asset and attack-surface register. |
+| **02 MINIMIZE** | Remove unnecessary capabilities after checking dependencies. | Reduced exposure and documented changes. |
+| **03 RESTRICT** | Limit identities, privileges, devices and communication paths. | Least-privilege and permitted-flow policies. |
+| **04 ISOLATE** | Separate systems according to their trust requirements. | Segmentation and management-access design. |
+| **05 PROTECT** | Apply supported platform, application and data protections. | Approved configuration and rollback arrangements. |
+| **06 MONITOR** | Establish useful event collection, alerts and drift checks. | Verified event collection and monitoring requirements. |
+| **07 VERIFY** | Test permitted and prohibited behaviour and business functions. | Reproducible positive/negative test evidence. |
+| **08 MAINTAIN** | Retest lifecycle changes and assign recovery ownership. | Maintenance, retest and restoration records. |
+
+**A/B/C verification**
+
+- **A — POLICY SOURCE / PROVENANCE:** Identify the authoritative policy, configuration owner, applicable rule and effective configuration.
+- **B — ACTUAL ENFORCEMENT:** Test permitted and prohibited behaviour using the relevant identity and network location. Correlate results with logs, counters or other evidence.
+- **C — PERSISTENCE AND RECOVERY:** Repeat relevant tests after lifecycle changes and verify a working rollback or restoration path.
+
+**Client deliverables, according to agreed scope:** asset and exposure register; applicable-control mapping and baseline observations; approved changes and configuration records; access and segmentation requirements; positive/negative test evidence; monitoring and recovery verification; exceptions, unsupported capabilities and residual risks; and handover with maintenance/retest guidance.
+
+**Explore the detailed service:** [System Hardening on GitHub](https://github.com/elite-cybersecurity-specialist/security-hardening) · [Existing System Hardening Blogger post](https://elite-cybersecurity-specialist.blogspot.com/2026/10/defensive-security-hardening.html).
 
 **Custom Secure Android Phones.** Sensitive communications and administration need a carefully prepared device and a workable operating routine. ECS configures GrapheneOS on supported Google Pixel devices, with an agreed setup that can cover verified installation, bootloader relocking, app separation, credentials, USB settings, approved encrypted apps and recovery arrangements. [Secure Android illustration][secure-android]
 
