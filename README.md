@@ -96,7 +96,7 @@ Team Leaders assign daily work, guide staff, check quality, monitor progress and
 
 **ADVANCED DEFENSIVE HARDENING — ECS 8-STEP ENGINEERING METHOD**
 
-![ECS advanced defensive hardening across devices, servers, networks and cloud using an eight-step engineering method.](assets/ecs-2026/slides/01-professional-services/01-elite-defence/ecs-eight-step-defensive-hardening.png)
+![ECS eight-step defensive hardening: Discover, Minimize, Restrict, Isolate, Protect, Monitor, Verify and Maintain, with engineering focus and outputs.](assets/ecs-2026/slides/01-professional-services/01-elite-defence/ecs-eight-step-engineering-method.png)
 
 ECS engineers security around what each asset does, the services and dependencies that must remain available, who and what may access it, and which unnecessary capabilities can be removed. Protection is enforced, monitored and verified while maintaining a workable recovery and maintenance path.
 
@@ -405,3 +405,4 @@ ECS publishes indicative selling ranges in Malaysian Ringgit (RM). Each quotatio
 [pre-sales]: assets/ecs-2026/slides/02-company-organization/08-marketing-sales-pre-sales/41-marketing-sales-pre-sales-overview.jpg
 [post-sales]: assets/ecs-2026/slides/02-company-organization/09-post-sales/44-post-sales-department-overview.jpg
 [hr-finance]: assets/ecs-2026/slides/02-company-organization/10-hr-finance/47-hr-finance-department-overview.jpg
+
