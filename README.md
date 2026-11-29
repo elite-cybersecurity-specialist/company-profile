@@ -2,7 +2,7 @@
 
 <h1 align="center">ELITE CYBERSECURITY SPECIALIST</h1>
 
-<p align="center"><strong>Company Profile | Revised 30 November 2026</strong></p>
+<p align="center"><strong>Company Profile | November 2026</strong></p>
 
 <p align="center">
   <a href="pdf/ECS_Company_Profile_2026-11.pdf"><strong>Download Company Profile (PDF)</strong></a>
@@ -26,7 +26,7 @@ Behind these engagements is a discreet network of highly skilled cybersecurity s
 
 | What you need | How ECS helps |
 | --- | --- |
-| Strengthen critical systems | [Advanced system hardening](#ecs-eight-step-defensive-hardening), secure configurations and verification across agreed infrastructure. |
+| Strengthen critical systems | [Advanced system hardening](#01-elite-defence-department), secure configurations and verification across agreed infrastructure. |
 | Test defensive readiness | [RED TEAM operations and penetration testing](#02-elite-offensive-department) that examine attack paths, exploitable weaknesses and detection effectiveness. |
 | Protect sensitive work | [Secure Android engineering and privacy architecture](#01-elite-defence-department), with [counter-surveillance assessment](#spyware-detection-counter-surveillance) where required. |
 | Build secure platforms | [Software, websites and application development](#03-software--website-development-department) designed around users, data and operational requirements. |
@@ -131,6 +131,16 @@ The client, site owner or relevant approving party grants access. The Field Mana
 
 ### 01. Elite Defence Department
 
+<!-- ECS-COMPANY-ADDITION:original-all-platform-cover:BEGIN -->
+
+![Elite Cybersecurity Specialist — Defensive System Hardening across websites, mobile phones, servers, networks, Wi-Fi, CCTV, endpoints, cloud, applications, databases, APIs, IoT, operating systems and virtualisation](https://raw.githubusercontent.com/elite-cybersecurity-specialist/security-hardening/main/5-system-hardening.png?v=817de7ae0285b764dfc6fca0bb83e823ffe9039b)
+
+<!-- ECS-COMPANY-ADDITION:original-all-platform-cover:END -->
+
+**Defensive System Hardening.** A secure configuration has to work with the services people depend on. ECS studies the existing environment, maps applicable controls, applies approved changes and verifies security enforcement alongside service operation. Scope can include Linux and Windows servers, operating systems, cloud, virtualisation, websites, APIs, databases, endpoints, networks, Wi-Fi, CCTV and IoT. Ongoing work can cover integrity monitoring, controlled updates, encrypted backups and recovery checks.
+
+<!-- ECS-COMPANY-ADDITION:hardening-guidance:BEGIN -->
+
 ![ECS advanced defensive hardening across devices, servers, networks and cloud using an eight-step engineering method.](assets/ecs-2026/slides/01-professional-services/01-elite-defence/ecs-eight-step-defensive-hardening.png)
 
 **Advanced Defensive Hardening.** ECS engineers security around what each asset does, the services and dependencies that must remain available, the identities and devices allowed to access it, and the capabilities that can be removed. Protection includes the operating system, workload, network and administration paths, with monitoring, maintenance and recovery considered together.
@@ -178,19 +188,31 @@ Discovery announcements and actual service reachability are assessed separately.
 
 **Explore the detailed service:** [System Hardening on GitHub](https://github.com/elite-cybersecurity-specialist/security-hardening) | [Existing System Hardening Blogger post](https://elite-cybersecurity-specialist.blogspot.com/2026/10/defensive-security-hardening.html).
 
-#### Custom-Hardened Mobile Devices
+<!-- ECS-COMPANY-ADDITION:hardening-guidance:END -->
+
+![Elite Defence system hardening across infrastructure, applications, networks and devices](assets/ecs-2026/slides/01-professional-services/01-elite-defence/12-defensive-system-hardening.jpg)
+
+**Custom Secure Android Phones.** Sensitive communications and administration need a carefully prepared device and a workable operating routine. ECS configures GrapheneOS on supported Google Pixel devices, with an agreed setup that can cover verified installation, bootloader relocking, app separation, credentials, USB settings, approved encrypted apps and recovery arrangements. [Secure Android illustration][secure-android]
+
+<!-- ECS-COMPANY-ADDITION:mobile-guidance:BEGIN -->
 
 **Custom Secure Android Phones.** ECS configures GrapheneOS on supported Google Pixel devices around communications, identity protection, application needs and recovery. [NIST SP 800-124 Rev. 2][guide-mobile] informs device-lifecycle decisions; [official GrapheneOS guidance][guide-graphene] governs the supported platform's installation, security behaviour and usage.
 
 An agreed setup can cover verified installation, bootloader relocking, integrity checks, updates, credentials, separate profiles, application permissions, USB settings and approved encrypted communications. Acceptance checks cover calling, messaging, authentication, required business apps and configured restrictions. Handover identifies the device/version, configuration, account ownership, update routine and loss/recovery arrangements. [Secure Android illustration][secure-android] | [Custom Secure Phones](https://github.com/elite-cybersecurity-specialist/custom-secure-phones)
 
-#### Anonymity & Ghost Mode
+<!-- ECS-COMPANY-ADDITION:mobile-guidance:END -->
+
+**Enhanced Anonymity & Privacy Architecture.** Privacy-sensitive work requires attention to devices, identities, infrastructure and communication routes together. ECS designs hardened operator devices, separate administration identities, restricted infrastructure access and protected communications. Depending on the agreed workflow, the design can use a protected public edge with a separate origin, or a Tor-only private service. Access boundaries and routing are validated against the threat model, with operating guidance for the people using the environment. [Public internet and payment architecture][public-architecture] · [Tor-only architecture][tor-architecture]
+
+<!-- ECS-COMPANY-ADDITION:privacy-guidance:BEGIN -->
 
 **Enhanced Anonymity & Privacy Architecture.** ECS designs privacy-sensitive environments around hardened operator devices, separate identities, restricted infrastructure access and protected communications. Relevant [NIST SP 800-207][guide-zt] principles inform explicit identity/device access decisions, with platform-specific hardening and application requirements applied to the actual hosts and services.
 
 A public-edge design separates the public website from the operator and origin administration route. Verification checks approved site operation, denied unapproved origin/management access, relevant IPv4/IPv6 and routing paths, application roles and payment/webhook dependencies. A Tor-only private design uses [official Tor documentation][guide-tor], protected service keys and a review of alternate clearnet, administration and application paths.
 
 The handover records trust zones, identities, permitted flows, provider dependencies, secrets ownership, monitoring, recovery and lifecycle retest triggers. Operational identity and endpoint risks remain part of the threat model. [Public internet and payment architecture][public-architecture] | [Tor-only architecture][tor-architecture]
+
+<!-- ECS-COMPANY-ADDITION:privacy-guidance:END -->
 
 <a id="spyware-detection-counter-surveillance"></a>
 
@@ -221,7 +243,13 @@ These illustrations explain what may require inspection. Findings are establishe
 | Physical and vehicle inspection | Inspect accessible compartments, mounting points and suspicious objects. |
 | Digital forensic review | Review authorised devices and relevant network findings; document observations and preserve evidence records. |
 
+The useful question is what the inspection can establish about a particular device, signal or location. Specialists combine methods suited to the equipment and available access, review suspected findings, explain their significance and recommend appropriate protective action.
+
+<!-- ECS-COMPANY-ADDITION:inspection-evidence:BEGIN -->
+
 Specialists combine methods suited to the suspected equipment and available access, record relevant device/signal and location context, review suspected findings and explain the recommended protective action. For digital forensic work within the agreed scope, [NIST SP 800-86][guide-forensics] informs evidence handling in the incident-response context. Findings include the assessment conditions, observations, evidence-custody records, limitations and follow-up actions.
+
+<!-- ECS-COMPANY-ADDITION:inspection-evidence:END -->
 
 **Assessment flow:** Consultation & Scope → Physical Inspection → Technical Assessment → Document Findings → Protective Action → Follow-Up & Verify.
 
@@ -247,6 +275,7 @@ Elite Defence owns the technical assessment. AI R&D supports technical analysis 
 
 Agreed scopes can include web and mobile applications, APIs, authentication and access controls, networks, wireless, cloud, identity infrastructure, CCTV and IoT. Any social engineering, phishing simulation or physical access testing is scoped with the owner.
 
+<!-- ECS-COMPANY-ADDITION:offensive-guidance:BEGIN -->
 
 #### Guidance and Testing Coverage
 
@@ -261,6 +290,8 @@ Agreed scopes can include web and mobile applications, APIs, authentication and 
 
 **Client reporting** connects each finding to the tested asset/version, access context, applicable requirement/test, reproducible observation, impact, remediation and retest outcome. Coverage and access limitations are documented with the completed work. The Black/Grey/White Box model describes the information and access available; it does not replace the technical test plan.
 
+<!-- ECS-COMPANY-ADDITION:offensive-guidance:END -->
+
 [Department overview][offensive-overview] · [Testing methods][testing-methods] · [ECS Penetration Testing](https://github.com/elite-cybersecurity-specialist/penetration-testing)
 
 <a id="04-software--website-development-department"></a>
@@ -273,6 +304,8 @@ Agreed scopes can include web and mobile applications, APIs, authentication and 
 
 **Custom Secure Websites.** Security is considered from the first design decisions: who can sign in, what each role can do, how sessions behave, where data goes and how the site is deployed. Projects can include corporate sites, online stores, portals, dashboards and custom web applications. Scope can include origin hardening, edge protection, hosted payment integrations, logging, backups and recovery.
 
+<!-- ECS-COMPANY-ADDITION:development-guidance:BEGIN -->
+
 #### Secure Delivery and Acceptance
 
 [NIST SSDF / SP 800-218][guide-ssdf] organises secure development across preparation, software protection, production and vulnerability handling. Applicable [OWASP ASVS][guide-asvs], [API Security][guide-api] or [mobile requirements][guide-masvs] define the product's technical security expectations.
@@ -284,6 +317,8 @@ Agreed scopes can include web and mobile applications, APIs, authentication and 
 
 For secure websites, acceptance includes role and object access, session behaviour, uploads, payment/webhook trust where used, origin/administration restrictions and representative business workflows. Applicable host/web-server benchmarks complement application requirements. [Custom secure website types][website-types]
 
+<!-- ECS-COMPANY-ADDITION:development-guidance:END -->
+
 [Department overview][development-overview] · [Custom secure website types][website-types] · [ECS System Development](https://github.com/elite-cybersecurity-specialist/system-development) · [ECS Custom Secure Websites](https://github.com/elite-cybersecurity-specialist/custom-secure-websites)
 
 <a id="05-education--training-department"></a>
@@ -292,15 +327,19 @@ For secure websites, acceptance includes role and object access, session behavio
 
 ![ECS three-day university cybersecurity seminar](assets/ecs-2026/slides/01-professional-services/04-education-training/27-university-cybersecurity-seminar.jpg)
 
-ECS turns practical cybersecurity work into structured learning through university seminars, hands-on workshops and corporate training. University seminars are planned for **2027**, with preparations underway. The proposed three-day programme covers **25 planned subjects**, with scope, materials, exercises and learning outcomes agreed with each institution.
+ECS turns practical cybersecurity work into structured learning through university seminars, hands-on workshops and corporate training. Sessions connect technical concepts with demonstrations, guided exercises, reporting and the responsibilities of authorised work. The proposed three-day university programme covers 25 planned subjects, with scope and materials agreed with each institution.
 
 | Day | Focus |
 | --- | --- |
-| 1 | Autonomous Defensive AI, guided operation, safeguards and validation, informed by relevant AI risk/security guidance. |
-| 2 | System hardening and privacy: asset discovery, threat models, applicable CIS/STIG/vendor requirements and A/B/C verification. |
-| 3 | Authorised penetration-testing scope: Black/Grey/White Box concepts, relevant OWASP guidance, NIST assessment planning, reporting and remediation. |
+| 1 | Autonomous Defensive AI, guided operation and safeguards in a controlled environment. |
+| 2 | System hardening and privacy, including asset discovery, threat models and applicable controls. |
+| 3 | Authorised penetration-testing scope, Black/Grey/White Box concepts, reporting and remediation. |
 
-Practical outcomes include defining a viable scope, recognising dependencies, explaining how a control is enforced and recovered, and connecting findings to remediation and retesting. The technical references follow the subject being taught.
+<!-- ECS-COMPANY-ADDITION:education-status:BEGIN -->
+
+University seminars are planned for **2027**, with preparations underway.
+
+<!-- ECS-COMPANY-ADDITION:education-status:END -->
 
 [Department overview][education-overview] · [Three-day seminar outline][seminar-outline]
 
@@ -317,6 +356,8 @@ AI R&D explores how specialist software and automation can support cybersecurity
 | [Battle-Hardened AI](https://github.com/elite-cybersecurity-specialist/battle-hardened-ai) | Autonomous defensive analysis, validation, security decisions and adaptable controls. |
 | [Battle Offensive AI](https://github.com/elite-cybersecurity-specialist/battle-offensive-ai) | Agent-assisted research into authorised assessment workflows, test selection and evidence validation. |
 
+<!-- ECS-COMPANY-ADDITION:ai-guidance:BEGIN -->
+
 #### AI Security and Evaluation Guidance
 
 [NIST AI RMF][guide-airmf] supports risk management across AI design, use and evaluation. Relevant [OWASP GenAI/agentic guidance][guide-genai] informs the surrounding application, data and tool boundaries.
@@ -324,6 +365,8 @@ AI R&D explores how specialist software and automation can support cybersecurity
 ECS defines the intended use, model/configuration, data sources, permitted actions, tool privileges and responsible owners. Evaluation uses representative and adverse cases with stated outcomes, reproducibility, failure observations and appropriate review/escalation arrangements. Engineering covers sensitive data and secrets, untrusted-input handling, output validation, audit records and stop/rollback or recovery paths. Relevant behaviour is re-evaluated after changes to models, prompts, data, policies, tools or deployment.
 
 Research outputs include the agreed prototypes, architecture, controlled demonstrations, evaluation results and recommendations. Operational suitability and support are assessed for the actual engagement, while maturity descriptions follow the relevant project documentation.
+
+<!-- ECS-COMPANY-ADDITION:ai-guidance:END -->
 
 [Department overview][ai-overview] · [AI research portfolio][ai-portfolio]
 
@@ -342,7 +385,13 @@ Exploit Development & Security Research is a research function **within the AI R
 | Controlled lab validation | Record conditions, observations, repeatability and research limitations. |
 | Defensive improvement | Translate findings into mitigations, detection opportunities and retest guidance. |
 
-Relevant [MITRE CWE][guide-cwe] entries support weakness classification and root-cause mapping; [NIST SSDF][guide-ssdf] vulnerability-response practices inform handling and prevention of recurrence. Records identify the affected component/version, authorised environment, preconditions, repeatable observations, impact, mitigation and retest guidance. Outputs include documented findings, controlled research demonstrations, technical analysis and practical defensive recommendations. This function remains part of AI R&D.
+<!-- ECS-COMPANY-ADDITION:research-guidance:BEGIN -->
+
+Relevant [MITRE CWE][guide-cwe] entries support weakness classification and root-cause mapping; [NIST SSDF][guide-ssdf] vulnerability-response practices inform handling and prevention of recurrence. Records identify the affected component/version, authorised environment, preconditions, repeatable observations, impact, mitigation and retest guidance.
+
+<!-- ECS-COMPANY-ADDITION:research-guidance:END -->
+
+Outputs include documented findings, controlled research demonstrations, technical analysis and practical defensive recommendations. This function remains part of AI R&D.
 
 
 ## Company Organization
@@ -377,9 +426,20 @@ Pre Sales and Post Sales coordinate the distribution of approved company, servic
 
 ### Security Standards and Company Credentials
 
+<!-- ECS-COMPANY-ADDITION:standards-guidance:BEGIN -->
+
 Technical references are explained within their relevant service sections. GRC coordinates policies, risks, control ownership, evidence and accepted exceptions using relevant [NIST CSF 2.0][guide-csf], [NIST SP 800-53][guide-53] and [ISO/IEC 27001][guide-iso]/27002 principles. Technical departments retain responsibility for their engineering records and verification.
 
 Company registration, service licences, company accreditation, personnel credentials and management-system certification are maintained as separate status records.
+
+<!-- ECS-COMPANY-ADDITION:standards-guidance:END -->
+
+| Area | Engineering references |
+| --- | --- |
+| Configuration hardening | Applicable CIS Controls and Benchmarks, DISA STIG/SRG guidance and vendor safeguards. |
+| Governance and access | NIST CSF 2.0, NIST SP 800-53, NIST SP 800-207, and ISO/IEC 27001 and 27002 principles. |
+| Application security | OWASP Top 10, ASVS and API Security, NIST SSDF (SP 800-218), and CISA Secure by Design. |
+| Threat-informed assessment | MITRE ATT&CK for relevant techniques and attack paths. |
 
 The corporate roadmap includes the Sdn. Bhd. transition and work toward applicable NACSA licensing, CyberSecurity Malaysia PTSP certification, CREST company accreditation and ISO/IEC 27001 certification. [NACSA licensing](https://www.nacsa.gov.my/application-licensing.php) · [CyberSecurity Malaysia PTSP scheme](https://iscb.cybersecurity.my/index.php/certification/management-system-certification/penetration-test/how-to-apply-2)
 
@@ -460,6 +520,7 @@ ECS publishes indicative selling ranges in Malaysian Ringgit (RM). Each quotatio
 [post-sales]: assets/ecs-2026/slides/02-company-organization/09-post-sales/44-post-sales-department-overview.jpg
 [hr-finance]: assets/ecs-2026/slides/02-company-organization/10-hr-finance/47-hr-finance-department-overview.jpg
 
+<!-- ECS-COMPANY-ADDITION:guide-references:BEGIN -->
 [guide-cis]: https://www.cisecurity.org/cis-benchmarks
 [guide-stig]: https://www.cyber.mil/stigs/
 [guide-wstg]: https://owasp.org/www-project-web-security-testing-guide/
@@ -491,3 +552,4 @@ ECS publishes indicative selling ranges in Malaysian Ringgit (RM). Each quotatio
 [guide-azure]: https://learn.microsoft.com/en-us/azure/security/fundamentals/overview
 [guide-gcp]: https://docs.cloud.google.com/architecture/framework/security
 [guide-redhat]: https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/security_hardening/index
+<!-- ECS-COMPANY-ADDITION:guide-references:END -->
