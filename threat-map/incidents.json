@@ -1,8 +1,27 @@
 {
   "schemaVersion": 1,
-  "revision": 5,
-  "verifiedThrough": "2026-11-22",
+  "revision": 6,
+  "verifiedThrough": "2026-11-29",
   "incidents": [
+    {
+      "id": "thailand-sec-ef-system-2026-11-26",
+      "disclosed": "2026-11-26",
+      "discovered": "2026-11-25",
+      "organisation": "Securities and Exchange Commission of Thailand / EF system",
+      "countries": [
+        "THA"
+      ],
+      "type": "Unauthorised access",
+      "sector": "Finance",
+      "status": "confirmed",
+      "summary": "The Thai SEC disclosed unauthorised access to its EF electronic-submission system involving 155 users at ten organisations. It said stolen login credentials were used, restricted access, notified affected users and reported the incident to the authorities. This is one organisational case, not 155 incidents.",
+      "sources": [
+        {
+          "label": "Thai SEC incident disclosure, 26 November 2026",
+          "url": "https://www.sec.or.th/TH/Pages/News_Detail.aspx?Lang=TH&NewsNo=259&NewsYear=2569&SECID=13602"
+        }
+      ]
+    },
     {
       "id": "ymca-singapore-youth-for-causes-2026-11-21",
       "disclosed": "2026-11-21",
@@ -36,6 +55,47 @@
         {
           "label": "JoyRide company statement, republished in full",
           "url": "https://www.philstar.com/business/biz-memos/2026/11/19/2571215/statement-joyride-reported-cybersecurity-incident/amp/"
+        }
+      ]
+    },
+    {
+      "id": "star-petroleum-refining-2026-11-18",
+      "disclosed": "2026-11-18",
+      "organisation": "Star Petroleum Refining (SPRC)",
+      "countries": [
+        "THA"
+      ],
+      "type": "Unauthorised access",
+      "sector": "Energy",
+      "status": "confirmed",
+      "summary": "SPRC notified the Stock Exchange of Thailand that a cyberattack enabled unauthorised access to company data. It contained the incident and continued investigating the affected information and possible financial impact. Customer services and other operations remained available.",
+      "sources": [
+        {
+          "label": "SPRC issuer disclosure via Stock Exchange of Thailand",
+          "url": "https://weblink.set.or.th/dat/news/202611/1294NWS181120260657533000T.pdf"
+        },
+        {
+          "label": "Kaohoon International report of the SPRC disclosure",
+          "url": "https://www.kaohooninternational.com/markets/594940"
+        }
+      ]
+    },
+    {
+      "id": "philippines-deped-official-mailbox-2026-11-14",
+      "disclosed": "2026-11-14",
+      "occurred": "2026-11-12",
+      "organisation": "Philippines Department of Education / official teacher mailbox",
+      "countries": [
+        "PHL"
+      ],
+      "type": "Account compromise",
+      "sector": "Education",
+      "status": "confirmed",
+      "summary": "DepEd confirmed compromise of an official teacher mailbox that was misused for threatening emails. The agency disabled the account and investigated unauthorised overseas access. This record concerns the confirmed mailbox compromise, not a confirmed breach of central DepEd systems or a count of exposed credentials.",
+      "sources": [
+        {
+          "label": "Mindanao Sentinel, reporting the DepEd statement",
+          "url": "https://themindanaosentinel.com/2026/11/deped-confirms-davao-oriental-teachers-email-hacked-linked-to-italy-bomb-threats-over-400000-credential-exposures-raise-cybersecurity-concerns/"
         }
       ]
     },
@@ -174,6 +234,24 @@
       ]
     },
     {
+      "id": "sats-tappee-school-meal-app-2026-11-10",
+      "disclosed": "2026-11-10",
+      "organisation": "SATS / Tappee school-meal application",
+      "countries": [
+        "SGP"
+      ],
+      "type": "Third-party breach",
+      "sector": "Education",
+      "status": "confirmed",
+      "summary": "SATS disclosed unauthorised access to its vendor-managed Tappee school-meal app. Student and parent information was affected; the app was suspended while meals continued through schools. SATS said its own IT infrastructure was not compromised, and the PDPC was investigating.",
+      "sources": [
+        {
+          "label": "CNA, reporting SATS and PDPC statements",
+          "url": "https://www.channelnewsasia.com/singapore/school-meal-ordering-app-tappee-sats-data-breach-cybersecurity-6539236"
+        }
+      ]
+    },
+    {
       "id": "philippine-air-force-data-breach-investigation-2026-11-10",
       "disclosed": "2026-11-10",
       "organisation": "Philippine Air Force data breach investigation",
@@ -271,6 +349,29 @@
         }
       ],
       "discovered": "2026-10-31"
+    },
+    {
+      "id": "our-second-nature-2026-11-08",
+      "disclosed": "2026-11-08",
+      "discovered": "2026-11-06",
+      "organisation": "Our Second Nature",
+      "countries": [
+        "SGP"
+      ],
+      "type": "Data breach",
+      "sector": "Retail",
+      "status": "confirmed",
+      "summary": "The retailer disclosed customer-data exposure following unauthorised access. Its investigation and regulatory review continued.",
+      "sources": [
+        {
+          "label": "The Straits Times, reporting the company notification",
+          "url": "https://www.straitstimes.com/singapore/local-clothing-brand-our-second-nature-hit-by-data-breach-customer-details-exposed"
+        },
+        {
+          "label": "CFCI chronology, linking the company notification reporting",
+          "url": "https://www.centreforcybersecurity.com/breach-alerts"
+        }
+      ]
     },
     {
       "id": "bureau-of-internal-revenue-data-leak-investigation-2026-11-07",
@@ -16457,6 +16558,48 @@
   },
   "regionalUpdates": {
     "THA": {
+      "date": "2026-11-26",
+      "kind": "Regulator incident disclosure",
+      "summary": "The Thai SEC disclosed unauthorised access to its EF electronic-submission system involving 155 users at ten organisations. It said stolen login credentials were used, restricted access, notified affected users and reported the incident to the authorities. This is one organisational case, not 155 incidents.",
+      "label": "Thai SEC incident disclosure, 26 November 2026",
+      "url": "https://www.sec.or.th/TH/Pages/News_Detail.aspx?Lang=TH&NewsNo=259&NewsYear=2569&SECID=13602",
+      "reviewedThrough": "2026-11-29"
+    },
+    "IDN": {
+      "date": "2026-11-28",
+      "kind": "Disputed-claim response",
+      "summary": "The Immigration director-general disputed the circulating passport-breach claim and said immigration services continued normally. This official response is retained as context; the disputed claim and its claimed record totals are not added to the case count.",
+      "label": "ANTARA report of the Immigration director-general response",
+      "url": "https://www.antaranews.com/berita/5884739/dirjen-imigrasi-bantah-isu-kebocoran-data-90-juta-paspor-ri",
+      "reviewedThrough": "2026-11-29"
+    },
+    "PHL": {
+      "date": "2026-11-19",
+      "kind": "Investigation update",
+      "summary": "JoyRide said a cybersecurity incident may have compromised certain data and that it was investigating the scope with authorities and security specialists. Its transport services remained available. The company described additional controls and advised customers to protect account credentials and one-time passwords.",
+      "url": "https://www.philstar.com/business/biz-memos/2026/11/19/2571215/statement-joyride-reported-cybersecurity-incident/amp/",
+      "label": "JoyRide company statement, republished in full",
+      "reviewedThrough": "2026-11-29"
+    },
+    "MYS": {
+      "date": "2026-11-18",
+      "kind": "Threat-context update",
+      "summary": "The Communications Minister discussed continuing monitoring and disputed broad claims of recent mass data theft. This is national threat context, not an additional individual incident or a national attack total. The separately recorded Health Ministry case remains in the register.",
+      "label": "Utusan report of the Communications Minister statement",
+      "url": "https://www.utusan.com.my/nasional/2026/11/tiada-laporan-ancaman-siber-besar-setakat-ini-fahmi/",
+      "reviewedThrough": "2026-11-29"
+    },
+    "SGP": {
+      "date": "2026-11-24",
+      "kind": "Updated organisation notice",
+      "summary": "YMCA updated its Youth For Causes notice on 24 November. Unauthorised portal access was confirmed; the extent of personal-data access, copying or extraction remained undetermined. The affected portal and database environment were closed, and affected individuals were being contacted.",
+      "label": "YMCA organisation notice, updated 24 November 2026",
+      "url": "https://ymca.org.sg/notice-about-cyber-breach-involving-the-youth-for-causes/",
+      "reviewedThrough": "2026-11-29"
+    }
+  },
+  "regionalUpdateHistory": {
+    "THA": {
       "date": "2026-11-11",
       "kind": "Follow-up",
       "summary": "Thailand’s Transport Ministry called for stronger aviation cybersecurity after the Thai Airways passenger-record disclosure. The case is recorded under Amadeus.",
@@ -16490,6 +16633,118 @@
       "summary": "YMCA confirmed unauthorised access to its Youth For Causes portal. The associated database held personal information; the extent of potential data exposure remained uncertain. The portal was shut down and independent forensic investigators were engaged.",
       "url": "https://ymca.org.sg/notice-about-cyber-breach-involving-the-youth-for-causes/",
       "label": "YMCA incident notice"
+    }
+  },
+  "coverage": {
+    "reviewedOn": "2026-11-30",
+    "reviewCutoff": "2026-11-29",
+    "cutoffTimezone": "Asia/Kuala_Lumpur",
+    "focusCountries": [
+      "MYS",
+      "SGP",
+      "THA",
+      "IDN",
+      "PHL"
+    ],
+    "caseUnit": "One sourced public organisational case brief; not an affected-person count, research-record total or national attack total.",
+    "selection": "Curated public register. Coverage depends on accessible organisation disclosures, regulators and attributed reporting; it is not a complete national incident census.",
+    "newCaseAdmission": "Cases require an organisation/authority disclosure or attributable reporting of that disclosure. Disputed-only claims and general advisories remain context and are not counted as new cases.",
+    "researchArchiveThrough": "2026-09-30",
+    "researchArchiveUpdate": "The existing GoTech research release and all research rows are retained unchanged; its cutoff has not been advanced to November.",
+    "crossBorderCounting": "A shared multi-country case is counted once in regional totals; country memberships may overlap.",
+    "reviewSources": [
+      {
+        "label": "Thai SEC incident disclosure, 26 November 2026",
+        "url": "https://www.sec.or.th/TH/Pages/News_Detail.aspx?Lang=TH&NewsNo=259&NewsYear=2569&SECID=13602",
+        "published": "2026-11-26"
+      },
+      {
+        "label": "SPRC issuer disclosure via Stock Exchange of Thailand",
+        "url": "https://weblink.set.or.th/dat/news/202611/1294NWS181120260657533000T.pdf",
+        "published": "2026-11-18"
+      },
+      {
+        "label": "Kaohoon International report of the SPRC disclosure",
+        "url": "https://www.kaohooninternational.com/markets/594940",
+        "published": "2026-11-18"
+      },
+      {
+        "label": "The Straits Times, reporting the company notification",
+        "url": "https://www.straitstimes.com/singapore/local-clothing-brand-our-second-nature-hit-by-data-breach-customer-details-exposed",
+        "published": "2026-11-13"
+      },
+      {
+        "label": "CFCI chronology, linking the company notification reporting",
+        "url": "https://www.centreforcybersecurity.com/breach-alerts",
+        "published": "2026-11-23"
+      },
+      {
+        "label": "CNA, reporting SATS and PDPC statements",
+        "url": "https://www.channelnewsasia.com/singapore/school-meal-ordering-app-tappee-sats-data-breach-cybersecurity-6539236",
+        "published": "2026-11-10"
+      },
+      {
+        "label": "Mindanao Sentinel, reporting the DepEd statement",
+        "url": "https://themindanaosentinel.com/2026/11/deped-confirms-davao-oriental-teachers-email-hacked-linked-to-italy-bomb-threats-over-400000-credential-exposures-raise-cybersecurity-concerns/",
+        "published": "2026-11-14"
+      },
+      {
+        "label": "YMCA organisation notice, updated 24 November 2026",
+        "url": "https://ymca.org.sg/notice-about-cyber-breach-involving-the-youth-for-causes/",
+        "published": "2026-11-24"
+      },
+      {
+        "label": "ANTARA report of the Immigration director-general response",
+        "url": "https://www.antaranews.com/berita/5884739/dirjen-imigrasi-bantah-isu-kebocoran-data-90-juta-paspor-ri",
+        "published": "2026-11-28"
+      },
+      {
+        "label": "Utusan report of the Communications Minister statement",
+        "url": "https://www.utusan.com.my/nasional/2026/11/tiada-laporan-ancaman-siber-besar-setakat-ini-fahmi/",
+        "published": "2026-11-18"
+      },
+      {
+        "label": "Philippine National Privacy Commission notification update",
+        "url": "https://privacy.gov.ph/npc-monitors-personal-data-breach-notifications-from-government-agencies/",
+        "published": "2026-11-10"
+      },
+      {
+        "label": "Singapore CSA statement on reported cyber incidents",
+        "url": "https://www.csa.gov.sg/news-events/press-releases/media-statement-on-recent-reported-cyber-incidents/",
+        "published": "2026-11-13"
+      }
+    ]
+  },
+  "countryReviews": {
+    "MYS": {
+      "reviewedThrough": "2026-11-29",
+      "caseCount": 21,
+      "newCases": 0,
+      "note": "Existing public case records retained. The 18 November ministerial update is context and does not establish a new case."
+    },
+    "SGP": {
+      "reviewedThrough": "2026-11-29",
+      "caseCount": 21,
+      "newCases": 2,
+      "note": "Added SATS/Tappee and Our Second Nature disclosures and refreshed the YMCA notice context to its 24 November update."
+    },
+    "THA": {
+      "reviewedThrough": "2026-11-29",
+      "caseCount": 10,
+      "newCases": 2,
+      "note": "Added the Thai SEC EF disclosure of 26 November and SPRC issuer disclosure of 18 November; affected-user totals are not event counts."
+    },
+    "IDN": {
+      "reviewedThrough": "2026-11-29",
+      "caseCount": 8,
+      "newCases": 0,
+      "note": "The 28 November immigration response disputes the passport-breach claim. The claim is context and is excluded from new case counts."
+    },
+    "PHL": {
+      "reviewedThrough": "2026-11-29",
+      "caseCount": 11,
+      "newCases": 1,
+      "note": "Added the confirmed DepEd mailbox compromise. Existing cases remain, while the NPC agency-notification context is not converted into extra inferred incidents."
     }
   }
 }
