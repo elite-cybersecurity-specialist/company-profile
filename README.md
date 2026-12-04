@@ -192,6 +192,28 @@ Discovery announcements and actual service reachability are assessed separately.
 
 ![Elite Defence system hardening across infrastructure, applications, networks and devices](assets/ecs-2026/slides/01-professional-services/01-elite-defence/12-defensive-system-hardening.jpg)
 
+<!-- ECS-COMPANY-ADDITION:project-ghost:BEGIN -->
+
+<a id="ecs-custom-kali-linux-project-ghost"></a>
+
+#### ECS Custom Kali Linux - Project GHOST
+
+![Project GHOST - ECS Custom Kali Linux, with four operating modes and single-command profile activation.](https://raw.githubusercontent.com/elite-cybersecurity-specialist/custom-kali-linux-ghost/main/assets/project-ghost-cover.png)
+
+**FROM HOURS OF MANUAL SETUP TO A SINGLE COMMAND.**
+
+ECS Custom Kali Linux brings workstation hardening, assessment workflows and **Project GHOST** profile automation together. On the ECS-preconfigured workstation, log in and run the chosen command. GHOST coordinates the prepared profile and reports status, avoiding hours of repeated manual setup before a penetration test.
+
+**ONE SYSTEM. FOUR MODES.** **WHITE GRAY** supports the normal hardened whitebox/graybox workstation; **GHOST BLACKBOX** applies the VPN-based assessment profile; **GHOST BLACKBOX TOR** adds Tor for selected tools; and **GHOST TOR** provides fail-closed Tor routing for covered desktop-user traffic.
+
+The documented 4 December 2026 baseline records **37 OK / 0 FAIL** in the project hardening script, **4/4 profiles passed** and **zero reported VPN errors during the final test**. The detailed project page explains the mode timings, automation, installed program layout and verification scope.
+
+**1250 USD** - preconfigured and tested environment, Project GHOST automation, documentation and agreed support. Device compatibility, delivery and third-party licence/account arrangements follow the agreed package.
+
+[Explore Project GHOST](https://github.com/elite-cybersecurity-specialist/custom-kali-linux-ghost) | [Four operating modes](https://github.com/elite-cybersecurity-specialist/custom-kali-linux-ghost/blob/main/docs/operating-modes.md) | [Where the program is installed](https://github.com/elite-cybersecurity-specialist/custom-kali-linux-ghost/blob/main/docs/installed-layout.md)
+
+<!-- ECS-COMPANY-ADDITION:project-ghost:END -->
+
 **Custom Secure Android Phones.** Sensitive communications and administration need a carefully prepared device and a workable operating routine. ECS configures GrapheneOS on supported Google Pixel devices, with an agreed setup that can cover verified installation, bootloader relocking, app separation, credentials, USB settings, approved encrypted apps and recovery arrangements. [Secure Android illustration][secure-android]
 
 <!-- ECS-COMPANY-ADDITION:mobile-guidance:BEGIN -->
