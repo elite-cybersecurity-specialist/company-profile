@@ -12,7 +12,7 @@
   <a href="https://elite-cybersecurity-specialist.blogspot.com/">Official ECS Blog</a>
 </p>
 
-> **HARDEN. TEST. VERIFY. IMPROVE.**
+> **Pentest . Remediate . Harden . Improvise**
 
 ## About ECS
 
@@ -521,7 +521,7 @@ ECS publishes indicative selling ranges in Malaysian Ringgit (RM). Each quotatio
 - [TikTok](https://www.tiktok.com/@yuhisern)
 - [X](https://x.com/yuhisern)
 
-**HARDEN. TEST. VERIFY. IMPROVE.**
+**Pentest . Remediate . Harden . Improvise**
 
 [org-chart]: assets/ecs-2026/source-images/latest-pdf-key-pages/04-org-chart-approved-2-6-2.png
 [defence-overview]: assets/ecs-2026/slides/01-professional-services/01-elite-defence/11-elite-defence-department-overview.jpg
