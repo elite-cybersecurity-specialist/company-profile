@@ -243,7 +243,7 @@ An agreed setup can cover verified installation, bootloader relocking, integrity
 
 #### ECS iPhone ZeroDay Scanner
 
-![ECS iPhone ZeroDay Scanner: images, videos, audio, documents, links and analyst-led Live Ad Testing, with SHA-256 verification, resumable scans and local inspection.](https://raw.githubusercontent.com/elite-cybersecurity-specialist/iphone-zeroday-scanner/main/assets/iPhone_ZeroDay_Scanner_Promo.png)
+![ECS iPhone ZeroDay Scanner: images, videos, audio, documents, links and analyst-led Live Ad Testing, with SHA-256 verification, resumable scans and local inspection.](https://raw.githubusercontent.com/elite-cybersecurity-specialist/iphone-zeroday-scanner/main/assets/iPhone_ZeroDay_Scanner_Promo.png?v=ca8b0678898a3b3133e0e8448f5712b7744351e7)
 
 ECS provides owner-authorised inspection of accessible iPhone media and suspicious files, combining read-only logical acquisition, local antivirus and supported file-format checks with analyst review. SHA-256 verification connects the acquired files and inspection inventory; resumable checkpoints retain completed work.
 
