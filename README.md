@@ -24,16 +24,25 @@ Our work connects the systems a business relies on: its servers, applications, n
 
 Behind these engagements is a discreet network of highly skilled cybersecurity specialists and ethical hackers whose identities remain confidential. We combine specialist knowledge with practical engineering, clear scope and documented handover so clients can understand the work and maintain the improvements.
 
+<!-- ECS-COMPANY-ADDITION:strategy-quote:BEGIN -->
+
+> **Defend where they cannot attack, and attack where they cannot defend.**
+>
+> Adapted from Sun Tzu, *The Art of War*, Chapter VI, “Weak Points and Strong.” [1910 Lionel Giles translation](https://www.gutenberg.org/files/66706/66706-h/66706-h.htm).
+
+<!-- ECS-COMPANY-ADDITION:strategy-quote:END -->
+
 | What you need | How ECS helps |
 | --- | --- |
 | Strengthen critical systems | [Advanced system hardening](#01-elite-defence-department), secure configurations and verification across agreed infrastructure. |
 | Test defensive readiness | [RED TEAM operations and penetration testing](#02-elite-offensive-department) that examine attack paths, exploitable weaknesses and detection effectiveness. |
 | Protect sensitive work | [Secure Android engineering and privacy architecture](#01-elite-defence-department), with [counter-surveillance assessment](#spyware-detection-counter-surveillance) where required. |
+| Investigate suspicious iPhone content | [iPhone ZeroDay Scanner](#ecs-iphone-zeroday-scanner): accessible-media inspection, local file checks, PDF link indicators and analyst-led Live Ad Testing. |
 | Build secure platforms | [Software, websites and application development](#03-software--website-development-department) designed around users, data and operational requirements. |
 | Develop practical skills | [Cybersecurity education and training](#04-education--training-department) for institutions, professionals and teams. |
 | Investigate emerging challenges | [AI R&D and security research](#05-ai-rd-department), including controlled exploit-development research and defensive improvement. |
 
-[Organisation & Leadership](#organisational-hierarchy) · [Professional Services](#professional-services) · [Spyware Detection](#spyware-detection-counter-surveillance) · [Company Organization](#company-organization) · [Field Operations](#field-operations) · [Red Team Field Manager](#red-team-field-manager) · [How We Deliver](#how-we-deliver) · [Sales & Pricing](#sales--pricing) · [Contact](#connect-with-elite-cybersecurity-specialist)
+[Organisation & Leadership](#organisational-hierarchy) · [Professional Services](#professional-services) · [Spyware Detection](#spyware-detection-counter-surveillance) · [iPhone ZeroDay Scanner](#ecs-iphone-zeroday-scanner) · [Company Organization](#company-organization) · [Field Operations](#field-operations) · [Red Team Field Manager](#red-team-field-manager) · [How We Deliver](#how-we-deliver) · [Sales & Pricing](#sales--pricing) · [Contact](#connect-with-elite-cybersecurity-specialist)
 
 <a id="our-10-departments"></a>
 
@@ -206,11 +215,15 @@ ECS Custom Kali Linux brings workstation hardening, assessment workflows and **P
 
 **ONE SYSTEM. FOUR MODES.** **WHITE GRAY** supports the normal hardened whitebox/graybox workstation; **GHOST BLACKBOX** applies the VPN-based assessment profile; **GHOST BLACKBOX TOR** adds Tor for selected tools; and **GHOST TOR** provides fail-closed Tor routing for covered desktop-user traffic.
 
+**Project GHOST uses NordVPN as its default tested VPN provider. Customers may use alternative compatible VPN providers, subject to integration and security validation.**
+
+The updated Tor/.onion privacy delivery specification requires direct Tor connectivity without an added VPN layer. VPN-based assessment traffic remains a separate role. Dedicated private bridges and gateway/workstation isolation are committed upgrades awaiting implementation and independent validation; the historical v1.8 checks remain attached to their original configuration.
+
 The documented 4 December 2026 baseline records **37 OK / 0 FAIL** in the project hardening script, **4/4 profiles passed** and **zero reported VPN errors during the final test**. The detailed project page explains the mode timings, automation, installed program layout and verification scope.
 
 **1250 USD** - preconfigured and tested environment, Project GHOST automation, documentation and agreed support. Device compatibility, delivery and third-party licence/account arrangements follow the agreed package.
 
-[Explore Project GHOST](https://github.com/elite-cybersecurity-specialist/custom-kali-linux-ghost) | [Four operating modes](https://github.com/elite-cybersecurity-specialist/custom-kali-linux-ghost/blob/main/docs/operating-modes.md) | [Where the program is installed](https://github.com/elite-cybersecurity-specialist/custom-kali-linux-ghost/blob/main/docs/installed-layout.md)
+[Explore Project GHOST](https://github.com/elite-cybersecurity-specialist/custom-kali-linux-ghost) | [Four operating modes](https://github.com/elite-cybersecurity-specialist/custom-kali-linux-ghost/blob/main/docs/operating-modes.md) | [Where the program is installed](https://github.com/elite-cybersecurity-specialist/custom-kali-linux-ghost/blob/main/docs/installed-layout.md) | [Privacy architecture and delivery status](https://github.com/elite-cybersecurity-specialist/custom-kali-linux-ghost/blob/main/docs/privacy-architecture.md)
 
 <!-- ECS-COMPANY-ADDITION:project-ghost:END -->
 
@@ -224,6 +237,31 @@ An agreed setup can cover verified installation, bootloader relocking, integrity
 
 <!-- ECS-COMPANY-ADDITION:mobile-guidance:END -->
 
+<!-- ECS-COMPANY-ADDITION:iphone-zeroday-scanner:BEGIN -->
+
+<a id="ecs-iphone-zeroday-scanner"></a>
+
+#### ECS iPhone ZeroDay Scanner
+
+![ECS iPhone ZeroDay Scanner: images, videos, audio, documents, links and analyst-led Live Ad Testing, with SHA-256 verification, resumable scans and local inspection.](https://raw.githubusercontent.com/elite-cybersecurity-specialist/iphone-zeroday-scanner/main/assets/iPhone_ZeroDay_Scanner_Promo.png)
+
+ECS provides owner-authorised inspection of accessible iPhone media and suspicious files, combining read-only logical acquisition, local antivirus and supported file-format checks with analyst review. SHA-256 verification connects the acquired files and inspection inventory; resumable checkpoints retain completed work.
+
+| Service coverage | Assessment focus |
+| --- | --- |
+| **Images, Videos and Audio** | Local file typing, antivirus, metadata and supported image/media decoding, with incomplete or unsupported checks recorded. |
+| **Documents** | Dedicated PDF structure, action and attachment checks; Word, Excel and PowerPoint receive hash, type and local antivirus triage. |
+| **Links** | PDF URL indicators recorded locally for analyst review. |
+| **Live Ad Testing** | Analyst-led review of authorised advertisement requests, redirects, landing pages and browser behaviour in a separate disposable test environment. |
+
+The file scanner operates offline by default without automatically uploading customer samples or visiting extracted URLs. Device identifiers, media, reports and full live-session traces stay private. The acquisition scope is the accessible media service, and findings describe the content and checks actually covered.
+
+Clients receive the agreed inventory and integrity records, findings, coverage limitations, analyst interpretation and follow-up recommendations. **Request for VVIP Customer Testimonies.**
+
+[Explore iPhone ZeroDay Scanner](https://github.com/elite-cybersecurity-specialist/iphone-zeroday-scanner) | [Discuss an assessment with ECS](https://wa.me/60172791717)
+
+<!-- ECS-COMPANY-ADDITION:iphone-zeroday-scanner:END -->
+
 **Enhanced Anonymity & Privacy Architecture.** Privacy-sensitive work requires attention to devices, identities, infrastructure and communication routes together. ECS designs hardened operator devices, separate administration identities, restricted infrastructure access and protected communications. Depending on the agreed workflow, the design can use a protected public edge with a separate origin, or a Tor-only private service. Access boundaries and routing are validated against the threat model, with operating guidance for the people using the environment. [Public internet and payment architecture][public-architecture] · [Tor-only architecture][tor-architecture]
 
 <!-- ECS-COMPANY-ADDITION:privacy-guidance:BEGIN -->
@@ -231,6 +269,8 @@ An agreed setup can cover verified installation, bootloader relocking, integrity
 **Enhanced Anonymity & Privacy Architecture.** ECS designs privacy-sensitive environments around hardened operator devices, separate identities, restricted infrastructure access and protected communications. Relevant [NIST SP 800-207][guide-zt] principles inform explicit identity/device access decisions, with platform-specific hardening and application requirements applied to the actual hosts and services.
 
 A public-edge design separates the public website from the operator and origin administration route. Verification checks approved site operation, denied unapproved origin/management access, relevant IPv4/IPv6 and routing paths, application roles and payment/webhook dependencies. A Tor-only private design uses [official Tor documentation][guide-tor], protected service keys and a review of alternate clearnet, administration and application paths.
+
+For Tor/.onion privacy access, ECS specifies direct Tor connectivity without an added VPN layer and verifies the agreed routing and fallback boundaries for the delivered environment. [Project GHOST privacy requirements](https://github.com/elite-cybersecurity-specialist/custom-kali-linux-ghost/blob/main/docs/privacy-architecture.md) distinguish its recorded baseline from the committed architecture upgrades.
 
 The handover records trust zones, identities, permitted flows, provider dependencies, secrets ownership, monitoring, recovery and lifecycle retest triggers. Operational identity and endpoint risks remain part of the threat model. [Public internet and payment architecture][public-architecture] | [Tor-only architecture][tor-architecture]
 
@@ -575,3 +615,4 @@ ECS publishes indicative selling ranges in Malaysian Ringgit (RM). Each quotatio
 [guide-gcp]: https://docs.cloud.google.com/architecture/framework/security
 [guide-redhat]: https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/security_hardening/index
 <!-- ECS-COMPANY-ADDITION:guide-references:END -->
+
