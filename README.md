@@ -2,10 +2,10 @@
 
 <h1 align="center">ELITE CYBERSECURITY SPECIALIST</h1>
 
-<p align="center"><strong>Company Profile | November 2026</strong></p>
+<p align="center"><strong>Company Profile | 2027</strong></p>
 
 <p align="center">
-  <a href="pdf/ECS_Company_Profile_2026-11.pdf"><strong>Download Company Profile (PDF)</strong></a>
+  <a href="pdf/ECS_Company_Profile_2027.pdf"><strong>Download Company Profile (PDF)</strong></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/elite-cybersecurity-specialist">GitHub Projects</a>
   &nbsp;·&nbsp;
@@ -541,7 +541,7 @@ ECS publishes indicative selling ranges in Malaysian Ringgit (RM). Each quotatio
 | Software or system development | RM30,000–150,000+ |
 | Cybersecurity seminar or workshop | RM3,000–12,000 |
 
-[Full pricing tables, engineering scope and commercial terms (PDF)](pdf/ECS_Company_Profile_2026-11.pdf)
+[Full pricing tables, engineering scope and commercial terms (PDF)](pdf/ECS_Company_Profile_2027.pdf)
 
 ## Connect with Elite Cybersecurity Specialist
 
